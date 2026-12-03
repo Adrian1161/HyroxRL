@@ -40,5 +40,5 @@ In doubles partners Run together and can split up the workout station as they se
 Race split data will be be investigated using Pyrox and public HYROX results. 
 
 ## Team Members
-Cameron Williams
-Adrian Estrada Jr
+- Cameron Williams
+- Adrian Estrada Jr
