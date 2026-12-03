@@ -30,11 +30,11 @@ In doubles partners Run together and can split up the workout station as they se
 
 ## Algorithms
 1. Value Iteration:
-    Calculates optimal reference strategy using a discretized race simulator.
+    - Calculates optimal reference strategy using a discretized race simulator.
 2. DQN (Deep Q-Network):
-    Approximates action value functions with a neural network and stabilizes training with experience replay.
+    - Approximates action value functions with a neural network and stabilizes training with experience replay.
 3. DDPG(Deep Deterministic Policy Gradient):
-    Uses actor-critic functions to learn continuous actions.
+    - Uses actor-critic functions to learn continuous actions.
 
 ## Data
 Race split data will be be investigated using Pyrox and public HYROX results. 
